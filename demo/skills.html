@@ -1,0 +1,262 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Skills - Mio.Dev</title>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "inverse-primary": "#fab3ca",
+                        "surface-tint": "#864d61",
+                        "primary": "#864d61",
+                        "outline": "#837377",
+                        "on-primary-container": "#7b4458",
+                        "surface-variant": "#e1e3e4",
+                        "on-secondary": "#ffffff",
+                        "primary-fixed-dim": "#fab3ca",
+                        "on-error-container": "#93000a",
+                        "surface-container": "#edeeef",
+                        "secondary": "#356572",
+                        "outline-variant": "#d5c2c6",
+                        "on-tertiary-fixed-variant": "#434463",
+                        "on-background": "#191c1d",
+                        "tertiary-fixed": "#e1e0ff",
+                        "on-error": "#ffffff",
+                        "on-secondary-fixed": "#001f27",
+                        "on-tertiary": "#ffffff",
+                        "surface-container-low": "#f3f4f5",
+                        "on-tertiary-container": "#525373",
+                        "tertiary": "#5a5c7c",
+                        "surface-dim": "#d9dadb",
+                        "surface-container-highest": "#e1e3e4",
+                        "secondary-fixed-dim": "#9ecede",
+                        "background": "#f8f9fa",
+                        "tertiary-fixed-dim": "#c3c3e9",
+                        "inverse-surface": "#2e3132",
+                        "on-primary": "#ffffff",
+                        "on-secondary-container": "#3a6977",
+                        "error": "#ba1a1a",
+                        "secondary-fixed": "#baeafa",
+                        "primary-container": "#ffb7ce",
+                        "on-primary-fixed": "#360b1e",
+                        "on-secondary-fixed-variant": "#1a4d5a",
+                        "surface": "#f8f9fa",
+                        "primary-fixed": "#ffd9e3",
+                        "on-surface-variant": "#514347",
+                        "secondary-container": "#b7e7f7",
+                        "on-primary-fixed-variant": "#6a364a",
+                        "surface-bright": "#f8f9fa",
+                        "error-container": "#ffdad6",
+                        "surface-container-high": "#e7e8e9",
+                        "surface-container-lowest": "#ffffff",
+                        "on-tertiary-fixed": "#171935",
+                        "inverse-on-surface": "#f0f1f2",
+                        "tertiary-container": "#c8c8ee",
+                        "on-surface": "#191c1d"
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "1rem",
+                        "lg": "2rem",
+                        "xl": "3rem",
+                        "full": "9999px"
+                    },
+                    "spacing": {
+                        "bento-gap": "20px",
+                        "gutter": "24px",
+                        "base": "8px",
+                        "container-padding": "40px"
+                    },
+                    "fontFamily": {
+                        "headline-md": ["Plus Jakarta Sans"],
+                        "body-lg": ["Plus Jakarta Sans"],
+                        "label-caps": ["Plus Jakarta Sans"],
+                        "body-sm": ["Plus Jakarta Sans"],
+                        "display-lg": ["Plus Jakarta Sans"]
+                    },
+                    "fontSize": {
+                        "headline-md": ["32px", { "lineHeight": "1.3", "fontWeight": "600" }],
+                        "body-lg": ["18px", { "lineHeight": "1.6", "fontWeight": "400" }],
+                        "label-caps": ["12px", { "lineHeight": "1", "letterSpacing": "0.05em", "fontWeight": "700" }],
+                        "body-sm": ["14px", { "lineHeight": "1.5", "fontWeight": "400" }],
+                        "display-lg": ["48px", { "lineHeight": "1.2", "letterSpacing": "-0.02em", "fontWeight": "700" }]
+                    }
+                }
+            }
+        }
+    </script>
+<style>
+        .mesh-bg {
+            background-image: 
+                radial-gradient(at 0% 0%, rgba(255, 183, 206, 0.4) 0px, transparent 50%),
+                radial-gradient(at 100% 100%, rgba(183, 231, 247, 0.4) 0px, transparent 50%);
+        }
+        .bento-card {
+            background: rgba(248, 249, 250, 0.6);
+            backdrop-filter: blur(30px);
+            -webkit-backdrop-filter: blur(30px);
+            border: 0.5px solid rgba(255, 255, 255, 0.8);
+            box-shadow: 0 20px 40px rgba(255, 183, 206, 0.1);
+        }
+    </style>
+</head>
+<body class="bg-surface text-on-surface font-body-sm relative min-h-screen overflow-x-hidden mesh-bg">
+<!-- TopNavBar -->
+<nav class="bg-surface/70 dark:bg-surface-dim/70 backdrop-blur-xl docked full-width top-0 sticky border-b border-white/20 backdrop-saturate-150 shadow-md shadow-primary/10 z-50">
+    <div class="flex justify-between items-center px-container-padding py-base w-full max-w-7xl mx-auto z-50">
+    <div class="font-headline-md text-headline-md font-bold text-primary dark:text-inverse-primary">
+                    Mio.Dev
+                </div>
+    <div class="hidden md:flex items-center gap-gutter">
+    <a class="text-on-surface-variant dark:text-on-surface hover:text-primary transition-colors font-label-caps text-label-caps hover:scale-105 transition-transform duration-300 hover:bg-white/10 px-4 py-2 rounded-full" href="#">关于</a>
+    <a class="text-on-surface-variant dark:text-on-surface hover:text-primary transition-colors font-label-caps text-label-caps hover:scale-105 transition-transform duration-300 hover:bg-white/10 px-4 py-2 rounded-full" href="#">教育</a>
+    <a class="text-primary dark:text-primary-fixed-dim font-bold  font-label-caps text-label-caps hover:scale-105 transition-transform duration-300 hover:bg-white/10 px-4 py-2 rounded-full" href="#">工作</a>
+    <a class="text-on-surface-variant dark:text-on-surface hover:text-primary transition-colors font-label-caps text-label-caps hover:scale-105 transition-transform duration-300 hover:bg-white/10 px-4 py-2 rounded-full border-b-2 border-primary" href="#">技能</a>
+    <a class="text-on-surface-variant dark:text-on-surface hover:text-primary transition-colors font-label-caps text-label-caps hover:scale-105 transition-transform duration-300 hover:bg-white/10 px-4 py-2 rounded-full" href="#">探索</a>
+    </div>
+    <button class="bg-primary-container text-on-primary-container px-4 py-2 rounded-full font-label-caps text-label-caps hover:scale-105 transition-transform duration-300">
+                    中文/EN
+                </button>
+    </div>
+    </nav>
+<!-- Main Content: Bento Grid -->
+<main class="max-w-7xl mx-auto px-container-padding py-12 md:py-24">
+<header class="mb-12 text-center">
+<h1 class="font-display-lg text-display-lg text-primary mb-4">Expertise Map</h1>
+<p class="font-body-lg text-body-lg text-on-surface-variant max-w-2xl mx-auto">A visual exploration of my technical capabilities and soft skills, organized for clarity and delight.</p>
+</header>
+<div class="grid grid-cols-1 md:grid-cols-12 gap-bento-gap">
+<!-- Design Skills Card -->
+<article class="bento-card rounded-xl p-8 md:col-span-7 hover:scale-[1.02] transition-transform duration-300 group">
+<div class="flex items-center gap-3 mb-8">
+<div class="w-12 h-12 rounded-full bg-primary-container flex items-center justify-center text-primary group-hover:scale-110 transition-transform shadow-inner shadow-white/50">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">palette</span>
+</div>
+<h2 class="font-headline-md text-headline-md text-on-surface">Design</h2>
+</div>
+<div class="space-y-6">
+<div>
+<div class="flex justify-between mb-2">
+<span class="font-label-caps text-label-caps text-on-surface-variant">UI/UX Design</span>
+<span class="font-label-caps text-label-caps text-primary">90%</span>
+</div>
+<div class="h-4 w-full bg-surface-container-high rounded-full overflow-hidden shadow-inner">
+<div class="h-full bg-primary rounded-full w-[90%] relative">
+<div class="absolute inset-0 bg-gradient-to-r from-transparent to-white/30"></div>
+</div>
+</div>
+</div>
+<div>
+<div class="flex justify-between mb-2">
+<span class="font-label-caps text-label-caps text-on-surface-variant">Interaction &amp; Prototyping</span>
+<span class="font-label-caps text-label-caps text-primary">85%</span>
+</div>
+<div class="h-4 w-full bg-surface-container-high rounded-full overflow-hidden shadow-inner">
+<div class="h-full bg-primary rounded-full w-[85%] relative">
+<div class="absolute inset-0 bg-gradient-to-r from-transparent to-white/30"></div>
+</div>
+</div>
+</div>
+<div>
+<div class="flex justify-between mb-2">
+<span class="font-label-caps text-label-caps text-on-surface-variant">Design Systems</span>
+<span class="font-label-caps text-label-caps text-primary">80%</span>
+</div>
+<div class="h-4 w-full bg-surface-container-high rounded-full overflow-hidden shadow-inner">
+<div class="h-full bg-primary rounded-full w-[80%] relative">
+<div class="absolute inset-0 bg-gradient-to-r from-transparent to-white/30"></div>
+</div>
+</div>
+</div>
+</div>
+</article>
+<!-- Engineering Skills Card -->
+<article class="bento-card rounded-xl p-8 md:col-span-5 hover:scale-[1.02] transition-transform duration-300 group">
+<div class="flex items-center gap-3 mb-8">
+<div class="w-12 h-12 rounded-full bg-secondary-container flex items-center justify-center text-secondary group-hover:scale-110 transition-transform shadow-inner shadow-white/50">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">code</span>
+</div>
+<h2 class="font-headline-md text-headline-md text-on-surface">Engineering</h2>
+</div>
+<div class="flex flex-wrap gap-3">
+<span class="px-4 py-2 rounded-full bg-secondary-container/50 text-on-secondary-container font-label-caps text-label-caps border border-white shadow-sm">React.js</span>
+<span class="px-4 py-2 rounded-full bg-secondary-container/50 text-on-secondary-container font-label-caps text-label-caps border border-white shadow-sm">Tailwind CSS</span>
+<span class="px-4 py-2 rounded-full bg-secondary-container/50 text-on-secondary-container font-label-caps text-label-caps border border-white shadow-sm">TypeScript</span>
+<span class="px-4 py-2 rounded-full bg-secondary-container/50 text-on-secondary-container font-label-caps text-label-caps border border-white shadow-sm">HTML/CSS</span>
+<span class="px-4 py-2 rounded-full bg-secondary-container/50 text-on-secondary-container font-label-caps text-label-caps border border-white shadow-sm">Framer Motion</span>
+<span class="px-4 py-2 rounded-full bg-secondary-container/50 text-on-secondary-container font-label-caps text-label-caps border border-white shadow-sm">Git</span>
+</div>
+</article>
+<!-- Soft Skills Card -->
+<article class="bento-card rounded-xl p-8 md:col-span-8 hover:scale-[1.02] transition-transform duration-300 group">
+<div class="flex items-center gap-3 mb-8">
+<div class="w-12 h-12 rounded-full bg-tertiary-container flex items-center justify-center text-tertiary group-hover:scale-110 transition-transform shadow-inner shadow-white/50">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">psychology</span>
+</div>
+<h2 class="font-headline-md text-headline-md text-on-surface">Soft Skills</h2>
+</div>
+<div class="grid grid-cols-2 md:grid-cols-4 gap-4">
+<div class="flex flex-col items-center justify-center p-4 bg-white/40 rounded-xl border border-white shadow-sm text-center">
+<span class="material-symbols-outlined text-tertiary mb-2">forum</span>
+<span class="font-label-caps text-label-caps text-on-surface-variant">Communication</span>
+</div>
+<div class="flex flex-col items-center justify-center p-4 bg-white/40 rounded-xl border border-white shadow-sm text-center">
+<span class="material-symbols-outlined text-tertiary mb-2">groups</span>
+<span class="font-label-caps text-label-caps text-on-surface-variant">Teamwork</span>
+</div>
+<div class="flex flex-col items-center justify-center p-4 bg-white/40 rounded-xl border border-white shadow-sm text-center">
+<span class="material-symbols-outlined text-tertiary mb-2">lightbulb</span>
+<span class="font-label-caps text-label-caps text-on-surface-variant">Problem Solving</span>
+</div>
+<div class="flex flex-col items-center justify-center p-4 bg-white/40 rounded-xl border border-white shadow-sm text-center">
+<span class="material-symbols-outlined text-tertiary mb-2">favorite</span>
+<span class="font-label-caps text-label-caps text-on-surface-variant">Empathy</span>
+</div>
+</div>
+</article>
+<!-- Languages Card -->
+<article class="bento-card rounded-xl p-8 md:col-span-4 hover:scale-[1.02] transition-transform duration-300 group">
+<div class="flex items-center gap-3 mb-8">
+<div class="w-12 h-12 rounded-full bg-primary-container flex items-center justify-center text-primary group-hover:scale-110 transition-transform shadow-inner shadow-white/50">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">language</span>
+</div>
+<h2 class="font-headline-md text-headline-md text-on-surface">Languages</h2>
+</div>
+<div class="space-y-6">
+<div class="flex items-center justify-between p-4 bg-white/40 rounded-xl border border-white shadow-sm">
+<div class="flex items-center gap-3">
+<span class="font-body-lg text-body-lg font-bold text-on-surface">EN</span>
+<span class="font-label-caps text-label-caps text-on-surface-variant">English</span>
+</div>
+<span class="px-3 py-1 bg-primary-container/30 text-primary rounded-full font-label-caps text-label-caps">Fluent</span>
+</div>
+<div class="flex items-center justify-between p-4 bg-white/40 rounded-xl border border-white shadow-sm">
+<div class="flex items-center gap-3">
+<span class="font-body-lg text-body-lg font-bold text-on-surface">ZH</span>
+<span class="font-label-caps text-label-caps text-on-surface-variant">中文</span>
+</div>
+<span class="px-3 py-1 bg-primary-container/30 text-primary rounded-full font-label-caps text-label-caps">Native</span>
+</div>
+</div>
+</article>
+</div>
+</main>
+<!-- Footer -->
+<footer class="bg-surface-container-low dark:bg-surface-container-highest full-width py-12 flat no shadows">
+<div class="flex flex-col md:flex-row justify-between items-center px-container-padding w-full max-w-7xl mx-auto">
+<div class="font-label-caps text-label-caps font-bold text-on-surface mb-4 md:mb-0">© 2024 Mio.Dev • 用心设计</div>
+<div class="flex gap-6">
+<a class="text-on-surface-variant hover:text-secondary font-body-sm text-body-sm hover:opacity-80 transition-opacity" href="#">领英</a>
+<a class="text-on-surface-variant hover:text-secondary font-body-sm text-body-sm hover:opacity-80 transition-opacity" href="#">代码仓库</a>
+<a class="text-on-surface-variant hover:text-secondary font-body-sm text-body-sm hover:opacity-80 transition-opacity" href="#">邮箱联系</a>
+</div>
+</div>
+</footer>
+</body></html>

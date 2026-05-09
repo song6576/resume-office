@@ -1,0 +1,273 @@
+<!DOCTYPE html>
+
+<html lang="zh-CN"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>工作经验 - Mio.Dev</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "inverse-primary": "#fab3ca",
+                        "surface-tint": "#864d61",
+                        "primary": "#864d61",
+                        "outline": "#837377",
+                        "on-primary-container": "#7b4458",
+                        "surface-variant": "#e1e3e4",
+                        "on-secondary": "#ffffff",
+                        "primary-fixed-dim": "#fab3ca",
+                        "on-error-container": "#93000a",
+                        "surface-container": "#edeeef",
+                        "secondary": "#356572",
+                        "outline-variant": "#d5c2c6",
+                        "on-tertiary-fixed-variant": "#434463",
+                        "on-background": "#191c1d",
+                        "tertiary-fixed": "#e1e0ff",
+                        "on-error": "#ffffff",
+                        "on-secondary-fixed": "#001f27",
+                        "on-tertiary": "#ffffff",
+                        "surface-container-low": "#f3f4f5",
+                        "on-tertiary-container": "#525373",
+                        "tertiary": "#5a5c7c",
+                        "surface-dim": "#d9dadb",
+                        "surface-container-highest": "#e1e3e4",
+                        "secondary-fixed-dim": "#9ecede",
+                        "background": "#f8f9fa",
+                        "tertiary-fixed-dim": "#c3c3e9",
+                        "inverse-surface": "#2e3132",
+                        "on-primary": "#ffffff",
+                        "on-secondary-container": "#3a6977",
+                        "error": "#ba1a1a",
+                        "secondary-fixed": "#baeafa",
+                        "primary-container": "#ffb7ce",
+                        "on-primary-fixed": "#360b1e",
+                        "on-secondary-fixed-variant": "#1a4d5a",
+                        "surface": "#f8f9fa",
+                        "primary-fixed": "#ffd9e3",
+                        "on-surface-variant": "#514347",
+                        "secondary-container": "#b7e7f7",
+                        "on-primary-fixed-variant": "#6a364a",
+                        "surface-bright": "#f8f9fa",
+                        "error-container": "#ffdad6",
+                        "surface-container-high": "#e7e8e9",
+                        "surface-container-lowest": "#ffffff",
+                        "on-tertiary-fixed": "#171935",
+                        "inverse-on-surface": "#f0f1f2",
+                        "tertiary-container": "#c8c8ee",
+                        "on-surface": "#191c1d"
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "1rem",
+                        "lg": "2rem",
+                        "xl": "3rem",
+                        "full": "9999px"
+                    },
+                    "spacing": {
+                        "bento-gap": "20px",
+                        "gutter": "24px",
+                        "base": "8px",
+                        "container-padding": "40px"
+                    },
+                    "fontFamily": {
+                        "headline-md": ["Plus Jakarta Sans", "sans-serif"],
+                        "body-lg": ["Plus Jakarta Sans", "sans-serif"],
+                        "label-caps": ["Plus Jakarta Sans", "sans-serif"],
+                        "body-sm": ["Plus Jakarta Sans", "sans-serif"],
+                        "display-lg": ["Plus Jakarta Sans", "sans-serif"]
+                    },
+                    "fontSize": {
+                        "headline-md": ["32px", { "lineHeight": "1.3", "fontWeight": "600" }],
+                        "body-lg": ["18px", { "lineHeight": "1.6", "fontWeight": "400" }],
+                        "label-caps": ["14px", { "lineHeight": "1", "letterSpacing": "0.05em", "fontWeight": "700" }],
+                        "body-sm": ["14px", { "lineHeight": "1.5", "fontWeight": "400" }],
+                        "display-lg": ["48px", { "lineHeight": "1.2", "letterSpacing": "-0.02em", "fontWeight": "700" }]
+                    }
+                }
+            }
+        }
+    </script>
+<style>
+        body {
+            background-color: #f8f9fa;
+            background-image: radial-gradient(at 0% 0%, hsla(339, 100%, 88%, 0.4) 0px, transparent 50%),
+                              radial-gradient(at 100% 0%, hsla(195, 100%, 85%, 0.4) 0px, transparent 50%),
+                              radial-gradient(at 100% 100%, hsla(339, 100%, 88%, 0.4) 0px, transparent 50%),
+                              radial-gradient(at 0% 100%, hsla(195, 100%, 85%, 0.4) 0px, transparent 50%);
+            background-attachment: fixed;
+            min-height: 100vh;
+        }
+        .glass-panel {
+            background: rgba(255, 255, 255, 0.4);
+            backdrop-filter: blur(30px);
+            -webkit-backdrop-filter: blur(30px);
+            border: 0.5px solid rgba(255, 255, 255, 0.8);
+        }
+    </style>
+</head>
+<body class="text-on-background font-body-lg antialiased selection:bg-primary-container selection:text-on-primary-container">
+<!-- TopNavBar -->
+<nav class="bg-surface/70 dark:bg-surface-dim/70 backdrop-blur-xl docked full-width top-0 sticky border-b border-white/20 backdrop-saturate-150 shadow-md shadow-primary/10 z-50">
+<div class="flex justify-between items-center px-container-padding py-base w-full max-w-7xl mx-auto z-50">
+<div class="font-headline-md text-headline-md font-bold text-primary dark:text-inverse-primary">
+                Mio.Dev
+            </div>
+<div class="hidden md:flex items-center gap-gutter">
+<a class="text-on-surface-variant dark:text-on-surface hover:text-primary transition-colors font-label-caps text-label-caps hover:scale-105 transition-transform duration-300 hover:bg-white/10 px-4 py-2 rounded-full" href="#">关于</a>
+<a class="text-on-surface-variant dark:text-on-surface hover:text-primary transition-colors font-label-caps text-label-caps hover:scale-105 transition-transform duration-300 hover:bg-white/10 px-4 py-2 rounded-full" href="#">教育</a>
+<a class="text-primary dark:text-primary-fixed-dim font-bold border-b-2 border-primary font-label-caps text-label-caps hover:scale-105 transition-transform duration-300 hover:bg-white/10 px-4 py-2 rounded-full" href="#">工作</a>
+<a class="text-on-surface-variant dark:text-on-surface hover:text-primary transition-colors font-label-caps text-label-caps hover:scale-105 transition-transform duration-300 hover:bg-white/10 px-4 py-2 rounded-full" href="#">技能</a>
+<a class="text-on-surface-variant dark:text-on-surface hover:text-primary transition-colors font-label-caps text-label-caps hover:scale-105 transition-transform duration-300 hover:bg-white/10 px-4 py-2 rounded-full" href="#">探索</a>
+</div>
+<button class="bg-primary-container text-on-primary-container px-4 py-2 rounded-full font-label-caps text-label-caps hover:scale-105 transition-transform duration-300">
+                中文/EN
+            </button>
+</div>
+</nav>
+<!-- Main Content Canvas -->
+<main class="max-w-7xl mx-auto px-container-padding py-12 md:py-24">
+<!-- Header Section -->
+<header class="mb-16 text-center md:text-left">
+<h1 class="font-display-lg text-display-lg text-primary mb-4">职业生涯</h1>
+<p class="font-body-lg text-body-lg text-on-surface-variant max-w-2xl">
+                记录我的职业发展历程，将严谨的结构与创新的探索相融合。
+            </p>
+</header>
+<!-- Vertical Timeline -->
+<div class="relative border-l-4 border-primary/20 ml-4 md:ml-8 space-y-16 pb-12">
+<!-- Experience Item 1 -->
+<div class="relative pl-8 md:pl-16">
+<!-- Timeline Dot -->
+<div class="absolute -left-[14px] top-8 w-6 h-6 rounded-full bg-primary border-4 border-white shadow-md"></div>
+<!-- Card -->
+<article class="glass-panel rounded-[2rem] p-8 md:p-10 group hover:scale-[1.01] transition-transform duration-300 shadow-sm hover:shadow-xl shadow-primary/5 hover:shadow-primary/10">
+<div class="flex flex-col md:flex-row gap-8">
+<!-- Company Logo/Icon Area -->
+<div class="flex-shrink-0 hidden sm:block">
+<div class="w-24 h-24 rounded-2xl bg-surface-container-high flex items-center justify-center shadow-inner overflow-hidden">
+<img alt="Company Logo placeholder" class="w-full h-full object-cover opacity-80" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDsyAmsqLMGyTcySxG2X-_YEbSJMQEX-udayZQn_fJuT6MFMdjwiNUsa0Hta6-wtsnsy_jrEzOWRbU8uG30vhWaLWxXjPztF82932GE-PtNBBmVDulT09k1340byPhxFw9IrblXaZaP0qaqIEAcAOJhGlS-0v7LxXVGIFpoTY8hFuKc0_e21Rg5CHef6SyXqVFRJCScSlEzx6bfanmiM6pVH41EpdntlnOpBr6nHCRBH8zkv0CP-lZy9smzoFG8eSjkCBLdMsKKdZI"/>
+</div>
+</div>
+<!-- Content Area -->
+<div class="flex-grow">
+<div class="flex flex-col md:flex-row md:justify-between md:items-start mb-4">
+<div>
+<h2 class="font-headline-md text-headline-md text-on-surface mb-1 group-hover:text-primary transition-colors">高级产品设计师</h2>
+<h3 class="font-body-lg text-body-lg text-secondary font-semibold">TechFlow Innovators</h3>
+</div>
+<div class="mt-2 md:mt-0 flex items-center gap-2 text-on-surface-variant bg-surface-container px-4 py-2 rounded-full inline-flex w-fit">
+<span class="material-symbols-outlined text-sm">calendar_today</span>
+<span class="font-label-caps text-label-caps">2021 - 至今</span>
+</div>
+</div>
+<div class="flex flex-wrap gap-2 mb-6">
+<span class="px-4 py-1.5 bg-primary-container/50 text-on-primary-container rounded-full font-label-caps text-label-caps">UI/UX</span>
+<span class="px-4 py-1.5 bg-secondary-container/50 text-on-secondary-container rounded-full font-label-caps text-label-caps">设计系统</span>
+<span class="px-4 py-1.5 bg-tertiary-container/50 text-on-tertiary-container rounded-full font-label-caps text-label-caps">原型设计</span>
+</div>
+<ul class="space-y-3 font-body-sm text-body-sm text-on-surface-variant list-none pl-0">
+<li class="flex items-start gap-3">
+<span class="material-symbols-outlined text-primary text-base mt-0.5" style="font-variation-settings: 'FILL' 1;">check_circle</span>
+<span>主导核心Web应用的重构设计，使提升用户留存率提升40%。</span>
+</li>
+<li class="flex items-start gap-3">
+<span class="material-symbols-outlined text-primary text-base mt-0.5" style="font-variation-settings: 'FILL' 1;">check_circle</span>
+<span>开发并维护跨5个独立产品线的综合设计系统。</span>
+</li>
+<li class="flex items-start gap-3">
+<span class="material-symbols-outlined text-primary text-base mt-0.5" style="font-variation-settings: 'FILL' 1;">check_circle</span>
+<span>指导初级设计师，建立每周评审机制，营造协作文化。</span>
+</li>
+</ul>
+<!-- Projects Section -->
+<div class="mt-8 pt-6 border-t border-outline-variant/30">
+<h4 class="font-bold text-on-surface mb-4 flex items-center gap-2">
+<span class="material-symbols-outlined text-primary">folder_open</span>
+                                项目展示
+                            </h4>
+<div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+<!-- Project Card 1 -->
+<a class="bg-surface-container-lowest/60 rounded-2xl p-4 border border-white/60 shadow-sm flex gap-4 items-center group/proj cursor-pointer hover:bg-surface-container-lowest hover:shadow-md transition-all duration-300" href="#">
+<div class="w-12 h-12 rounded-xl bg-primary-container/80 flex items-center justify-center text-primary material-symbols-outlined group-hover/proj:scale-110 transition-transform">design_services</div>
+<div>
+<h5 class="font-bold text-on-surface group-hover/proj:text-primary transition-colors text-sm">Design System V2</h5>
+<p class="text-xs text-on-surface-variant mt-1">企业级组件库重构</p>
+</div>
+</a>
+<!-- Project Card 2 -->
+<a class="bg-surface-container-lowest/60 rounded-2xl p-4 border border-white/60 shadow-sm flex gap-4 items-center group/proj cursor-pointer hover:bg-surface-container-lowest hover:shadow-md transition-all duration-300" href="#">
+<div class="w-12 h-12 rounded-xl bg-secondary-container/80 flex items-center justify-center text-secondary material-symbols-outlined group-hover/proj:scale-110 transition-transform">web</div>
+<div>
+<h5 class="font-bold text-on-surface group-hover/proj:text-secondary transition-colors text-sm">核心数据看板</h5>
+<p class="text-xs text-on-surface-variant mt-1">复杂数据可视化探索</p>
+</div>
+</a>
+</div>
+</div>
+</div>
+</div>
+</article>
+</div>
+<!-- Experience Item 2 -->
+<div class="relative pl-8 md:pl-16">
+<!-- Timeline Dot -->
+<div class="absolute -left-[14px] top-8 w-6 h-6 rounded-full bg-secondary border-4 border-white shadow-md"></div>
+<!-- Card -->
+<article class="glass-panel rounded-[2rem] p-8 md:p-10 group hover:scale-[1.01] transition-transform duration-300 shadow-sm hover:shadow-xl shadow-secondary/5 hover:shadow-secondary/10">
+<div class="flex flex-col md:flex-row gap-8">
+<!-- Company Logo/Icon Area -->
+<div class="flex-shrink-0 hidden sm:block">
+<div class="w-24 h-24 rounded-2xl bg-surface-container-high flex items-center justify-center shadow-inner overflow-hidden">
+<img alt="Company Logo placeholder" class="w-full h-full object-cover opacity-80" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCmuL6L2NZscBZZCHRNn6voKwW6Qgw-XEqWu03SCKWh_vgyykNiBoAJzC5i6XTmTZxyxb5_dAOj_J5IklMKWvQ-lWjW99Jv4NC6X27Y0D4SHKfeOcwdl9XsRtY7SJpavch3XjTGOdA1HCY322PPXla98UcJdg8QYsNTGBitYdPL8pG9woPuwvX--SgbC-thRnnGQE4CHeKlVG52NQDEbF4Kzb1ZGr-4q2gHc4mou56YRwcoN8qoMAw1vRhlA4RAhGWWWrCou9jEoz4"/>
+</div>
+</div>
+<!-- Content Area -->
+<div class="flex-grow">
+<div class="flex flex-col md:flex-row md:justify-between md:items-start mb-4">
+<div>
+<h2 class="font-headline-md text-headline-md text-on-surface mb-1 group-hover:text-secondary transition-colors">UI工程师</h2>
+<h3 class="font-body-lg text-body-lg text-primary font-semibold">Creative Canvas Agency</h3>
+</div>
+<div class="mt-2 md:mt-0 flex items-center gap-2 text-on-surface-variant bg-surface-container px-4 py-2 rounded-full inline-flex w-fit">
+<span class="material-symbols-outlined text-sm">calendar_today</span>
+<span class="font-label-caps text-label-caps">2018 - 2021</span>
+</div>
+</div>
+<div class="flex flex-wrap gap-2 mb-6">
+<span class="px-4 py-1.5 bg-secondary-container/50 text-on-secondary-container rounded-full font-label-caps text-label-caps">React</span>
+<span class="px-4 py-1.5 bg-tertiary-container/50 text-on-tertiary-container rounded-full font-label-caps text-label-caps">Tailwind CSS</span>
+<span class="px-4 py-1.5 bg-primary-container/50 text-on-primary-container rounded-full font-label-caps text-label-caps">Figma</span>
+</div>
+<ul class="space-y-3 font-body-sm text-body-sm text-on-surface-variant list-none pl-0">
+<li class="flex items-start gap-3">
+<span class="material-symbols-outlined text-secondary text-base mt-0.5" style="font-variation-settings: 'FILL' 1;">check_circle</span>
+<span>搭建设计与工程之间的桥梁，确保复杂界面的像素级实现。</span>
+</li>
+<li class="flex items-start gap-3">
+<span class="material-symbols-outlined text-secondary text-base mt-0.5" style="font-variation-settings: 'FILL' 1;">check_circle</span>
+<span>优化前端性能，将核心客户门户的加载时间减少25%。</span>
+</li>
+</ul>
+<!-- Note: This entry intentionally has no projects section to demonstrate flexibility -->
+</div>
+</div>
+</article>
+</div>
+</div>
+</main>
+<!-- Footer -->
+<footer class="bg-surface-container-low dark:bg-surface-container-highest full-width py-12 flex flex-col md:flex-row justify-between items-center px-container-padding w-full mt-12">
+<div class="font-label-caps text-label-caps font-bold text-on-surface mb-4 md:mb-0">
+            © 2024 Mio.Dev • 用心设计
+        </div>
+<div class="flex gap-6">
+<a class="text-on-surface-variant hover:text-secondary font-body-sm text-body-sm hover:opacity-80 transition-opacity" href="#">领英 (LinkedIn)</a>
+<a class="text-on-surface-variant hover:text-secondary font-body-sm text-body-sm hover:opacity-80 transition-opacity" href="#">GitHub</a>
+<a class="text-on-surface-variant hover:text-secondary font-body-sm text-body-sm hover:opacity-80 transition-opacity" href="#">电子邮件</a>
+</div>
+</footer>
+</body></html>

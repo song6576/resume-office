@@ -1,0 +1,264 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Mio.Dev - Discovery</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "inverse-primary": "#fab3ca",
+                        "surface-tint": "#864d61",
+                        "primary": "#864d61",
+                        "outline": "#837377",
+                        "on-primary-container": "#7b4458",
+                        "surface-variant": "#e1e3e4",
+                        "on-secondary": "#ffffff",
+                        "primary-fixed-dim": "#fab3ca",
+                        "on-error-container": "#93000a",
+                        "surface-container": "#edeeef",
+                        "secondary": "#356572",
+                        "outline-variant": "#d5c2c6",
+                        "on-tertiary-fixed-variant": "#434463",
+                        "on-background": "#191c1d",
+                        "tertiary-fixed": "#e1e0ff",
+                        "on-error": "#ffffff",
+                        "on-secondary-fixed": "#001f27",
+                        "on-tertiary": "#ffffff",
+                        "surface-container-low": "#f3f4f5",
+                        "on-tertiary-container": "#525373",
+                        "tertiary": "#5a5c7c",
+                        "surface-dim": "#d9dadb",
+                        "surface-container-highest": "#e1e3e4",
+                        "secondary-fixed-dim": "#9ecede",
+                        "background": "#f8f9fa",
+                        "tertiary-fixed-dim": "#c3c3e9",
+                        "inverse-surface": "#2e3132",
+                        "on-primary": "#ffffff",
+                        "on-secondary-container": "#3a6977",
+                        "error": "#ba1a1a",
+                        "secondary-fixed": "#baeafa",
+                        "primary-container": "#ffb7ce",
+                        "on-primary-fixed": "#360b1e",
+                        "on-secondary-fixed-variant": "#1a4d5a",
+                        "surface": "#f8f9fa",
+                        "primary-fixed": "#ffd9e3",
+                        "on-surface-variant": "#514347",
+                        "secondary-container": "#b7e7f7",
+                        "on-primary-fixed-variant": "#6a364a",
+                        "surface-bright": "#f8f9fa",
+                        "error-container": "#ffdad6",
+                        "surface-container-high": "#e7e8e9",
+                        "surface-container-lowest": "#ffffff",
+                        "on-tertiary-fixed": "#171935",
+                        "inverse-on-surface": "#f0f1f2",
+                        "tertiary-container": "#c8c8ee",
+                        "on-surface": "#191c1d"
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "1rem",
+                        "lg": "2rem",
+                        "xl": "3rem",
+                        "full": "9999px"
+                    },
+                    "spacing": {
+                        "bento-gap": "20px",
+                        "gutter": "24px",
+                        "base": "8px",
+                        "container-padding": "40px"
+                    },
+                    "fontFamily": {
+                        "headline-md": ["Plus Jakarta Sans"],
+                        "body-lg": ["Plus Jakarta Sans"],
+                        "label-caps": ["Plus Jakarta Sans"],
+                        "body-sm": ["Plus Jakarta Sans"],
+                        "display-lg": ["Plus Jakarta Sans"]
+                    },
+                    "fontSize": {
+                        "headline-md": ["32px", { "lineHeight": "1.3", "fontWeight": "600" }],
+                        "body-lg": ["18px", { "lineHeight": "1.6", "fontWeight": "400" }],
+                        "label-caps": ["12px", { "lineHeight": "1", "letterSpacing": "0.05em", "fontWeight": "700" }],
+                        "body-sm": ["14px", { "lineHeight": "1.5", "fontWeight": "400" }],
+                        "display-lg": ["48px", { "lineHeight": "1.2", "letterSpacing": "-0.02em", "fontWeight": "700" }]
+                    }
+                }
+            }
+        }
+    </script>
+<style>
+        body {
+            background: radial-gradient(circle at top left, rgba(255, 183, 206, 0.15) 0%, transparent 40%),
+                        radial-gradient(circle at bottom right, rgba(186, 234, 250, 0.2) 0%, transparent 50%),
+                        var(--color-surface);
+            background-attachment: fixed;
+        }
+
+        .glass-card {
+            background: rgba(255, 255, 255, 0.6);
+            backdrop-filter: blur(30px);
+            -webkit-backdrop-filter: blur(30px);
+            border: 0.5pt solid rgba(255, 255, 255, 0.8);
+            transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+        }
+
+        .glass-card:hover {
+            transform: scale(1.02);
+            background: rgba(255, 255, 255, 0.75);
+            box-shadow: 0 20px 40px rgba(255, 183, 206, 0.15);
+        }
+
+        .clay-icon {
+            filter: drop-shadow(0 4px 6px rgba(134, 77, 97, 0.1));
+        }
+
+        .tag-pill {
+            background: rgba(255, 183, 206, 0.2);
+            backdrop-filter: blur(10px);
+            border: 1px solid rgba(255, 255, 255, 0.5);
+        }
+        
+        .tag-pill-secondary {
+            background: rgba(186, 234, 250, 0.3);
+            backdrop-filter: blur(10px);
+            border: 1px solid rgba(255, 255, 255, 0.5);
+        }
+    </style>
+</head>
+<body class="text-on-background min-h-screen flex flex-col font-body-lg text-body-lg">
+<!-- TopNavBar -->
+<nav class="bg-surface/70 dark:bg-surface-dim/70 backdrop-blur-xl sticky top-0 w-full z-50 border-b border-white/20 backdrop-saturate-150 shadow-md shadow-primary/10">
+    <div class="flex justify-between items-center px-container-padding py-base w-full max-w-7xl mx-auto z-50">
+    <!-- Brand -->
+    <a class="font-headline-md text-headline-md font-bold text-primary dark:text-inverse-primary hover:scale-105 transition-transform duration-300" href="#">
+                    Mio.Dev
+                </a>
+    <!-- Navigation Links -->
+    <div class="hidden md:flex gap-6 items-center">
+    <a class="font-label-caps text-label-caps text-primary dark:text-primary-fixed-dim font-bold rounded-lg scale-95 duration-200 transition-all ease-out px-3 py-2" href="#">关于</a>
+    <a class="font-label-caps text-label-caps text-on-surface-variant dark:text-on-surface hover:text-primary transition-colors hover:scale-105 duration-300 px-3 py-2 rounded-lg hover:bg-white/50" href="#">教育</a>
+    <a class="font-label-caps text-label-caps text-on-surface-variant dark:text-on-surface hover:text-primary transition-colors hover:scale-105 duration-300 px-3 py-2 rounded-lg hover:bg-white/50" href="#">工作</a>
+    <a class="font-label-caps text-label-caps text-on-surface-variant dark:text-on-surface hover:text-primary transition-colors hover:scale-105 duration-300 px-3 py-2 rounded-lg hover:bg-white/50" href="#">技能</a>
+    <a class="font-label-caps text-label-caps text-on-surface-variant dark:text-on-surface hover:text-primary transition-colors hover:scale-105 duration-300 px-3 py-2 rounded-lg hover:bg-white/50 border-b-2 border-primary" href="#">发现</a>
+    </div>
+    <!-- Trailing Action / Language Switcher -->
+    <button class="bg-surface-container-lowest/80 backdrop-blur-md border border-white/50 rounded-full px-4 py-2 font-label-caps text-label-caps text-primary hover:scale-105 transition-transform duration-300 shadow-sm shadow-primary/5 flex items-center gap-2">
+    <span class="material-symbols-outlined text-[16px]">language</span>
+                    中文/EN
+                </button>
+    </div>
+    </nav>
+<!-- Main Content Canvas -->
+<main class="flex-grow px-container-padding py-12 max-w-[1280px] mx-auto w-full">
+<!-- Header Section -->
+<header class="mb-12 text-center md:text-left">
+<h1 class="font-display-lg text-display-lg text-primary mb-4">Discoveries &amp; Projects</h1>
+<p class="font-body-lg text-body-lg text-on-surface-variant max-w-2xl">
+                A curated collection of digital experiments, design explorations, and slices of daily inspiration. Building things with joy and a touch of kawaii aesthetics.
+            </p>
+</header>
+<!-- Bento Grid Layout -->
+<div class="grid grid-cols-1 md:grid-cols-12 gap-bento-gap auto-rows-[250px]">
+<!-- Featured Project (Large 2x2 style) -->
+<article class="glass-card rounded-xl md:col-span-8 md:row-span-2 overflow-hidden flex flex-col relative group cursor-pointer">
+<div class="h-2/3 w-full relative overflow-hidden bg-surface-container">
+<img alt="Abstract digital workspace" class="object-cover w-full h-full group-hover:scale-105 transition-transform duration-700 ease-out" data-alt="A highly detailed, aesthetically pleasing digital workspace setup with soft pastel lighting, primarily pink and blue hues. The scene includes a sleek modern monitor displaying colorful abstract shapes, a minimalist keyboard, and a small potted succulent. The environment feels clean, approachable, and technologically sophisticated, reflecting a modern Glassmorphism UI style with soft ambient shadows." src="https://lh3.googleusercontent.com/aida-public/AB6AXuBcH5EyYDkTMDwjRyOaWZNRD0pXoY2I1k62pnDHJQu2tT1c16hawAXoow_vc3e8Xim7h3VL7PKtfrQJGI5LRH26Ycw6ExT5UYHdNU4Wqo_haEk2TJyAKCP_-6gOm-CPTcdYD0WmqdqG0EbvnKlsg0hOphR_xGTQHwU82KcwVFN-eHO1uJH6pKTVDFbTJSDGY3t_A158suI9a5lMEcsTka2MH4vS_rlmkUhLMJKwFI0VuRDsa3L9LXcbfJYwHKjXoK0ssoUbfuDne5E"/>
+<div class="absolute inset-0 bg-gradient-to-t from-black/40 to-transparent"></div>
+</div>
+<div class="p-6 flex flex-col flex-grow justify-between bg-white/40">
+<div>
+<h2 class="font-headline-md text-headline-md text-primary mb-2">Project: Sakura Design System</h2>
+<p class="font-body-sm text-body-sm text-on-surface-variant line-clamp-2">A comprehensive, approachable design system inspired by Japanese cherry blossoms and modern iOS glassmorphism principles. Built for scale and delight.</p>
+</div>
+<div class="flex gap-2 mt-4">
+<span class="tag-pill font-label-caps text-label-caps text-primary px-3 py-1 rounded-full">UI/UX</span>
+<span class="tag-pill font-label-caps text-label-caps text-primary px-3 py-1 rounded-full">Design Systems</span>
+</div>
+</div>
+</article>
+<!-- Small Square Project 1 -->
+<article class="glass-card rounded-xl md:col-span-4 md:row-span-1 p-6 flex flex-col justify-between cursor-pointer group">
+<div class="flex justify-between items-start mb-4">
+<div class="w-12 h-12 rounded-full bg-primary-container flex items-center justify-center clay-icon">
+<span class="material-symbols-outlined text-primary" data-icon="palette" data-weight="fill" style="font-variation-settings: 'FILL' 1;">palette</span>
+</div>
+<span class="material-symbols-outlined text-outline-variant group-hover:text-primary transition-colors" data-icon="arrow_outward">arrow_outward</span>
+</div>
+<div>
+<h3 class="font-body-lg text-body-lg font-bold text-on-surface mb-1">Color Theory Tool</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant mb-3">Interactive palette generator with accessibility checks.</p>
+<div class="flex gap-2">
+<span class="tag-pill-secondary font-label-caps text-label-caps text-secondary px-3 py-1 rounded-full">React</span>
+</div>
+</div>
+</article>
+<!-- Small Square Project 2 -->
+<article class="glass-card rounded-xl md:col-span-4 md:row-span-1 p-6 flex flex-col justify-between cursor-pointer group">
+<div class="flex justify-between items-start mb-4">
+<div class="w-12 h-12 rounded-full bg-secondary-container flex items-center justify-center clay-icon">
+<span class="material-symbols-outlined text-secondary" data-icon="code" data-weight="fill" style="font-variation-settings: 'FILL' 1;">code</span>
+</div>
+<span class="material-symbols-outlined text-outline-variant group-hover:text-secondary transition-colors" data-icon="arrow_outward">arrow_outward</span>
+</div>
+<div>
+<h3 class="font-body-lg text-body-lg font-bold text-on-surface mb-1">Bento Framework</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant mb-3">CSS layout library for asymmetric dashboard grids.</p>
+<div class="flex gap-2">
+<span class="tag-pill font-label-caps text-label-caps text-primary px-3 py-1 rounded-full">CSS</span>
+</div>
+</div>
+</article>
+<!-- Medium Wide Project -->
+<article class="glass-card rounded-xl md:col-span-6 md:row-span-1 overflow-hidden flex relative group cursor-pointer">
+<div class="w-2/5 relative overflow-hidden bg-surface-container">
+<img alt="Data visualization interface" class="object-cover w-full h-full group-hover:scale-105 transition-transform duration-700 ease-out" data-alt="A clean, modern data visualization dashboard interface shown on a tablet screen. The UI features soft pastel colored charts, rounded corners, and a light-mode glassmorphic aesthetic. The tablet rests on a light wooden desk next to a cup of matcha latte, creating a warm, approachable, and highly organized professional setting." src="https://lh3.googleusercontent.com/aida-public/AB6AXuDFcLwywYUUzC5C9QtpBJYZPbwOg_PmpJZkgizVsYnPxZrWue8accQ7o3M6KNLD4nafwUSxizK_oba4xD1hst5nsmC20RJgcBmZqhLNJCQRVRbn7QrLH4Eb7XWsOZsqT0F9Y-rAsqkxTqcl0j-VHZhgU-PeM8jMBq7XqXHh2OT9-A0qjJUAttxaYIXQcRSbt0OwI6jf5GBQdIc7j9VMSxb_-4-CSC7zg6lbj1OyuQ1GQEWfR4keMmjj5aYI9iJUnTz00rsjl9sBK9M"/>
+</div>
+<div class="w-3/5 p-6 flex flex-col justify-center bg-white/40">
+<h3 class="font-body-lg text-body-lg font-bold text-primary mb-2">Metrics Dashboard</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant mb-4">Visualizing complex datasets through approachable, soft UI patterns.</p>
+<div class="flex gap-2">
+<span class="tag-pill-secondary font-label-caps text-label-caps text-secondary px-3 py-1 rounded-full">Data Viz</span>
+<span class="tag-pill font-label-caps text-label-caps text-primary px-3 py-1 rounded-full">Vue</span>
+</div>
+</div>
+</article>
+<!-- Personal Interests / Daily Life (Photo Gallery style) -->
+<article class="glass-card rounded-xl md:col-span-6 md:row-span-1 p-6 relative overflow-hidden group">
+<div class="absolute inset-0 z-0 opacity-20">
+<img alt="Coffee shop lifestyle" class="object-cover w-full h-full" data-alt="A softly focused, aesthetic lifestyle photograph of a minimalist cafe setting. There is a beautifully poured latte on a light oak table, accompanied by an open notebook with neat handwriting and a sleek silver pen. The lighting is natural, bright, and warm, emphasizing pastel tones and a calm, organized 'kawaii-professional' atmosphere." src="https://lh3.googleusercontent.com/aida-public/AB6AXuAUS8KEwiE-C9ZZDrvHSlmgwklwPSCpHZQSfEdtYrvf9qVL2gB52DQLYojH-_JQoj4fzQnR1lqftBeMgKQSh0ng2HCCXHIYP0cALWUYqL5ZpYS2L9YHTSqiWfHJiOe2UivhaRHecGQ2OgYhYIFO28Nb1fp9jzlnINlvUR7KeQzOU2jWfHdDPiF0nBjJv1YKvp2OZo191IZiZGhtQRdqe7RQ0Hz2q86TEwJ7esDUwLZDK21xTM0CkpSeN8eKDavC6epTmcfc0s6Cyic"/>
+</div>
+<div class="relative z-10 flex flex-col h-full justify-between">
+<div>
+<div class="flex items-center gap-2 mb-2">
+<span class="material-symbols-outlined text-primary" data-icon="coffee" data-weight="fill" style="font-variation-settings: 'FILL' 1;">coffee</span>
+<h3 class="font-headline-md text-[24px] text-primary">Daily Life &amp; Interests</h3>
+</div>
+<p class="font-body-lg text-body-lg text-on-surface font-medium max-w-[80%]">Exploring specialty coffee, collecting mechanical keyboards, and capturing urban minimalism.</p>
+</div>
+<div class="flex justify-end">
+<button class="bg-primary/10 hover:bg-primary/20 text-primary font-label-caps text-label-caps px-6 py-3 rounded-full backdrop-blur-md transition-all duration-200 active:scale-95 flex items-center gap-2">
+                            View Gallery <span class="material-symbols-outlined text-sm" data-icon="arrow_forward">arrow_forward</span>
+</button>
+</div>
+</div>
+</article>
+</div>
+</main>
+<!-- Footer -->
+<footer class="bg-surface-container-low dark:bg-surface-container-highest full-width py-12 flex flex-col md:flex-row justify-between items-center px-container-padding w-full mt-auto">
+<div class="font-label-caps text-label-caps font-bold text-on-surface mb-4 md:mb-0">© 2024 Mio.Dev • 用心设计</div>
+<div class="flex space-x-6">
+<a class="font-body-sm text-body-sm text-on-surface-variant hover:text-secondary hover:opacity-80 transition-opacity" href="#">领英</a>
+<a class="font-body-sm text-body-sm text-on-surface-variant hover:text-secondary hover:opacity-80 transition-opacity" href="#">GitHub</a>
+<a class="font-body-sm text-body-sm text-on-surface-variant hover:text-secondary hover:opacity-80 transition-opacity" href="#">邮箱</a>
+</div>
+</footer>
+</body></html>
